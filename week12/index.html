@@ -10,15 +10,19 @@
   <!-- 1. 企画メモ -->
   <h2>企画メモ</h2>
   <ul>
-    <li>テーマ(A・B):【B】</li>
-    <li>サイトのタイトル案:【Steamで自分好みのゲームを探す】</li>
-    <li>対象読者:【Steamでゲームをプレイしている人や、これからプレイしようとしている人】</li>
-    <li>伝えたいこと:【ゲーム価格やセール情報の調べ方、自分好みのゲームの探し方】</li>
+    <li>テーマ(A・B): B(調べて伝える紹介サイト)</li>
+    <li>サイトのタイトル案: Steamで自分好みのゲームを探す</li>
+    <li>対象読者: Steamでゲームをプレイしている人や、これからプレイしようとしている人</li>
+    <li>伝えたいこと: ゲームの価格やセール情報の調べ方と、自分好みのゲームの探し方</li>
   </ul>
-  <p>【steamでゲームをプレイしている人、しようとしている人が効率的にゲームを探せるように案内したい。
-    掲載するサイトはsteamDB、steamインタラクティブレコメンダー、GOTYリンク（年度別受賞作品と候補作品）】</p>
+  <p>
+    Steamで次に何をプレイするか迷ったときや、気になるゲームを買うか迷ったときに役立つサイトを作りたい。<br>
+    SteamのインタラクティブレコメンダーやSteamアワードの過去の受賞作品を使って、プレイしたいゲームを探す方法を紹介する。<br>
+    気になるゲームが見つかったら、SteamDBで過去の価格やセール履歴を調べ、Steamの公式ストアで今の価格を確認する。<br>
+    ホームから、ゲームを探すページと価格を調べるページに進めるようにする。
+  </p>
 
-  <!-- 2. 出典リスト(初版)。行は <tr> ごとコピーして増やす -->
+  <!-- 2. 出典リスト(初版) -->
   <h2>出典リスト(初版)</h2>
   <table border="1">
     <tr>
@@ -28,36 +32,34 @@
       <th>信頼できると判断した理由(発信者・日付・根拠)</th>
     </tr>
     <tr>
-      <td>【SteamDB】</td>
-      <td><a href="https://steamdb.info/">【URL】</a></td>
-      <td>【2026年12月07日】</td>
-      <td>【】</td>
+      <td>SteamDB</td>
+      <td><a href="https://steamdb.info/">https://steamdb.info/</a></td>
+      <td>2026年12月7日</td>
+      <td>SteamDBは独立したサイトで、Steamストアなどを情報源とし、取得方法をFAQで公開している。過去の価格を調べるときに使い、購入時の価格はSteamの公式ストアで確認する。</td>
     </tr>
     <tr>
-      <td>【steamインタラクティブレコメンダー】</td>
-      <td><a href="https://store.steampowered.com/recommender/">【URL】</a></td>
-      <td>【2026年12月07日】</td>
-      <td>【steam公式サイトに掲載されているタブ】</td>
+      <td>Steamインタラクティブレコメンダー</td>
+      <td><a href="https://store.steampowered.com/recommender/">https://store.steampowered.com/recommender/</a></td>
+      <td>2026年12月7日</td>
+      <td>Steamを運営するValveが提供する公式機能である。2020年3月18日の公式発表では、プレイ時間のデータをもとに、遊び方が似ている利用者の傾向からゲームをすすめる仕組みが説明されている。</td>
     </tr>
     <tr>
-      <td>【　】</td>
-      <td><a href="【URL】">【URL】</a></td>
-      <td>【　】</td>
-      <td>【　】</td>
+      <td>Steamアワード（過去の受賞作品）</td>
+      <td><a href="https://store.steampowered.com/steamawards/archive">https://store.steampowered.com/steamawards/archive</a></td>
+      <td>2026年12月9日</td>
+      <td>Valveが主催し、Steamコミュニティの投票で受賞作品が選ばれる。公式アーカイブから各年のページを開くと、ゲームオブザイヤー賞などの結果を確認できる。</td>
     </tr>
   </table>
 
-  <!-- 3. サイト構成図。ページ名と役割を書く -->
+  <!-- 3. サイト構成図 -->
   <h2>サイト構成図</h2>
-  <p>共通ナビゲーション:【ページ名を / で区切って並べる(例:ホーム / ○○ / △△ / 出典)】</p>
+  <p>共通ナビゲーション: ホーム / ゲームを探す / 価格・セールを確認する / 出典</p>
   <ol>
-    <li>index.html(ホーム):【役割と内容】</li>
-    <li>【price】.html(【価格・セール情報の調べ方】):【steamdbサイトで価格とセール履歴や今後のセール予定などの調べ方を紹介】</li>
-    <li>【search】.html(【自分好みのゲームの探し方】):【自分の経験に基づき、次にプレイするゲームを成功的に探すために役立つ情報の紹介】</li>
-    <li>【ファイル名】.html(【ページ名】):【役割と内容】</li>
+    <li>index.html（ホーム）: サイトの目的を説明し、各ページへのリンクを置く。</li>
+    <li>search.html（ゲームを探す）: Steamの推薦機能とSteamアワードを使って、プレイしたいゲームの候補を探す方法を紹介する。気になるゲームが見つかったら、価格を確認するページへ案内する。</li>
+    <li>price.html（価格・セールを確認する）: SteamDBで過去の価格やセール履歴を調べ、Steamの公式ストアで現在の購入価格を確認する方法を紹介する。</li>
+    <li>sources.html（出典）: 参考にしたサイトのURLと閲覧日、使った素材の出典と利用条件をまとめる。</li>
   </ol>
-  <!-- 図を描く場合は、紙の写真か画像を置く。個人情報が写らないこと -->
-  <!-- <img src="structure.png" alt="【図の説明】"> -->
 
   <!-- 4. 素材リスト(初版) -->
   <h2>素材リスト(初版)</h2>
@@ -69,22 +71,16 @@
       <th>ライセンス(自作・フリー素材・CCなど)</th>
     </tr>
     <tr>
-      <td>【　】</td>
-      <td>【　】</td>
-      <td>【　】</td>
-      <td>【　】</td>
+      <td>画像（ゲームパッドのSVGアイコン）</td>
+      <td>index.htmlの「次にプレイしたいゲームを探したい」</td>
+      <td><a href="https://fontawesome.com/icons/gamepad?f=classic&amp;s=solid">Font Awesome Free（Gamepad）</a></td>
+      <td>Fonticons, Inc. / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td>
     </tr>
     <tr>
-      <td>【　】</td>
-      <td>【　】</td>
-      <td>【　】</td>
-      <td>【　】</td>
-    </tr>
-    <tr>
-      <td>【　】</td>
-      <td>【　】</td>
-      <td>【　】</td>
-      <td>【　】</td>
+      <td>画像（価格グラフのSVGアイコン）</td>
+      <td>index.htmlの「気になるゲームの価格を調べたい」</td>
+      <td><a href="https://fontawesome.com/icons/chart-line?f=classic&amp;s=solid">Font Awesome Free（Chart Line）</a></td>
+      <td>Fonticons, Inc. / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td>
     </tr>
   </table>
 </body>
